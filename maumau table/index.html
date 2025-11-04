@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>maumau Table </title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+</head>
+<body>
+    
+<div id="tabela">
+    <nav>
+    <table cellpadding="100vh" border="5" width="100%" height="700px">
+        <tr>
+            <td align="center" colspan="3">bah É os GÚRI</td>
+        </tr>
+        <tr>
+            <td width="20%" align="center">
+    <p>Menu</p>
+    <button onclick="carregarImagem('xexa.jpg'); return false;">xexa</button> 
+    
+    <button onclick="carregarImagem('fei.jpg'); return false;">luiz</button>
+    
+    <button onclick="carregarImagem('Captura de tela 2025-05-08 130227.png'); return false;">samu</button> 
+   
+     <button onclick="carregarImagem('tropa.jpg'); return false;">tropa</button> 
+
+    <button onclick="window.location.href='index.html'">Back</button> 
+  </td>
+            <td width="50%" align="center" id="conteudo_central">
+                <p>Clique em um botão da pagina Menu  para ver a imagem.</p>
+            </td>
+            <td width="10%" align="center"> nós te amamos glauber </td>
+        </tr>
+        <tr>
+            <td align="center" colspan="3">bjs bebê</td>
+        </tr>
+    </table>
+    </nav>
+</div>
+
+<script>
+    function carregarImagem(nomeArquivo) {
+    
+        const celula = document.getElementById('conteudo_central');
+        
+   
+        celula.innerHTML = '<img src="' + nomeArquivo + '" alt="Imagem do Menu" style="max-width: 100%; max-height: 100%; object-fit: contain;">';
+    }
+</script>
+
+</body>
+</html>
